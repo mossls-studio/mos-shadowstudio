@@ -1,0 +1,41 @@
+{
+  "category": {
+    "zh": "MOS 视效",
+    "en": "MOS VFX"
+  },
+  "name": {
+    "zh": "mos_多层阴影",
+    "en": "mos_shadowstudio"
+  },
+  "description": {
+    "zh": "多层衰减阴影工作室：通过指数分布的多层柔影模拟自然接触阴影与环境光遮蔽（AO），支持常规柔影、内阴影、径向投影与连续长阴影四种模式，并提供近/远双色渐变、扩展/收缩与自动画布外扩。",
+    "en": "Multi-layer falloff shadow studio: stacks exponentially distributed soft shadows to simulate natural contact AO and ambient bounce tail. Supports Normal Soft Shadow, Inner Shadow, Radial Projection, and Long Shadow with near/far color ramp, spread/choke, and automatic canvas padding."
+  },
+  "groups": {
+    "分层与衰减": { "zh": "分层与衰减", "en": "Layers & Falloff" },
+    "颜色渐变": { "zh": "颜色渐变", "en": "Color Ramp" },
+    "径向投影": { "zh": "径向投影", "en": "Radial Projection" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "mode": {
+      "name": { "zh": "阴影模式", "en": "Shadow Mode" },
+      "options": {
+        "zh": ["常规柔影", "内阴影", "径向投影", "长阴影"],
+        "en": ["Normal Soft Shadow", "Inner Shadow", "Radial Projection", "Long Shadow"]
+      }
+    },
+    "angle": { "name": { "zh": "阴影角度", "en": "Shadow Angle" } },
+    "distance": { "name": { "zh": "阴影距离 px", "en": "Distance px" } },
+    "softness": { "name": { "zh": "柔化半径 px", "en": "Softness px" } },
+    "opacity": { "name": { "zh": "不透明度 %", "en": "Opacity %" } },
+    "layers": { "name": { "zh": "阴影层数", "en": "Layers" } },
+    "falloff": { "name": { "zh": "衰减强度 %", "en": "Falloff %" } },
+    "spread": { "name": { "zh": "扩展 / 收缩 %", "en": "Spread %" } },
+    "color_near": { "name": { "zh": "近处颜色", "en": "Color Near" } },
+    "color_far": { "name": { "zh": "远处颜色", "en": "Color Far" } },
+    "origin_point": { "name": { "zh": "投影中心", "en": "Origin Point" } },
+    "shadow_only": { "name": { "zh": "仅显示阴影", "en": "Shadow Only" } },
+    "mix": { "name": { "zh": "混合 %", "en": "Mix %" } }
+  }
+}
