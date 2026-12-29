@@ -12,9 +12,9 @@
     "en": "Multi-layer falloff shadow studio: stacks exponentially distributed soft shadows to simulate natural contact AO and ambient bounce tail. Supports Normal Soft Shadow, Inner Shadow, Radial Projection, and Long Shadow with near/far color ramp, spread/choke, and automatic canvas padding."
   },
   "groups": {
+    "基础投影": { "zh": "基础投影", "en": "Base Shadow" },
     "分层与衰减": { "zh": "分层与衰减", "en": "Layers & Falloff" },
     "颜色渐变": { "zh": "颜色渐变", "en": "Color Ramp" },
-    "径向投影": { "zh": "径向投影", "en": "Radial Projection" },
     "输出": { "zh": "输出", "en": "Output" }
   },
   "params": {

@@ -14,23 +14,22 @@ pub const I_ANGLE: usize = 1;
 pub const I_DISTANCE: usize = 2;
 pub const I_SOFTNESS: usize = 3;
 pub const I_OPACITY: usize = 4;
+pub const I_ORIGIN_X: usize = 5;
+pub const I_ORIGIN_Y: usize = 6;
 
-pub const I_LAYERS: usize = 5;
-pub const I_FALLOFF: usize = 6;
-pub const I_SPREAD: usize = 7;
+pub const I_LAYERS: usize = 7;
+pub const I_FALLOFF: usize = 8;
+pub const I_SPREAD: usize = 9;
 
-pub const I_COLOR_NEAR_R: usize = 8;
-pub const I_COLOR_NEAR_G: usize = 9;
-pub const I_COLOR_NEAR_B: usize = 10;
-pub const I_COLOR_NEAR_A: usize = 11;
+pub const I_COLOR_NEAR_R: usize = 10;
+pub const I_COLOR_NEAR_G: usize = 11;
+pub const I_COLOR_NEAR_B: usize = 12;
+pub const I_COLOR_NEAR_A: usize = 13;
 
-pub const I_COLOR_FAR_R: usize = 12;
-pub const I_COLOR_FAR_G: usize = 13;
-pub const I_COLOR_FAR_B: usize = 14;
-pub const I_COLOR_FAR_A: usize = 15;
-
-pub const I_ORIGIN_X: usize = 16;
-pub const I_ORIGIN_Y: usize = 17;
+pub const I_COLOR_FAR_R: usize = 14;
+pub const I_COLOR_FAR_G: usize = 15;
+pub const I_COLOR_FAR_B: usize = 16;
+pub const I_COLOR_FAR_A: usize = 17;
 
 pub const I_SHADOW_ONLY: usize = 18;
 pub const I_MIX: usize = 19;
@@ -50,13 +49,15 @@ pub fn manifest() -> Value {
                 "name": "阴影模式",
                 "type": "popup",
                 "options": ["常规柔影", "内阴影", "径向投影", "长阴影"],
-                "default": 0
+                "default": 0,
+                "group": "基础投影"
             },
             {
                 "id": "angle",
                 "name": "阴影角度",
                 "type": "angle",
-                "default": 135
+                "default": 135,
+                "group": "基础投影"
             },
             {
                 "id": "distance",
@@ -67,7 +68,8 @@ pub fn manifest() -> Value {
                 "max": 1000,
                 "sliderMin": 0,
                 "sliderMax": 300,
-                "decimals": 1
+                "decimals": 1,
+                "group": "基础投影"
             },
             {
                 "id": "softness",
@@ -78,7 +80,8 @@ pub fn manifest() -> Value {
                 "max": 400,
                 "sliderMin": 0,
                 "sliderMax": 150,
-                "decimals": 1
+                "decimals": 1,
+                "group": "基础投影"
             },
             {
                 "id": "opacity",
@@ -87,7 +90,15 @@ pub fn manifest() -> Value {
                 "default": 65,
                 "min": 0,
                 "max": 100,
-                "decimals": 1
+                "decimals": 1,
+                "group": "基础投影"
+            },
+            {
+                "id": "origin_point",
+                "name": "投影中心",
+                "type": "point",
+                "default": [0.5, 0.5],
+                "group": "基础投影"
             },
             {
                 "id": "layers",
@@ -135,13 +146,6 @@ pub fn manifest() -> Value {
                 "type": "color",
                 "default": [0.08, 0.14, 0.28, 1.0],
                 "group": "颜色渐变"
-            },
-            {
-                "id": "origin_point",
-                "name": "投影中心",
-                "type": "point",
-                "default": [0.5, 0.5],
-                "group": "径向投影"
             },
             {
                 "id": "shadow_only",

@@ -35,12 +35,12 @@ IDX = {
     "distance": 2,
     "softness": 3,
     "opacity": 4,
-    "layers": 5,
-    "falloff": 6,
-    "spread": 7,
-    "color_near": (8, 9, 10, 11),
-    "color_far": (12, 13, 14, 15),
-    "origin_point": (16, 17),
+    "origin_point": (5, 6),
+    "layers": 7,
+    "falloff": 8,
+    "spread": 9,
+    "color_near": (10, 11, 12, 13),
+    "color_far": (14, 15, 16, 17),
     "shadow_only": 18,
     "mix": 19,
 }
@@ -110,13 +110,13 @@ def make_params(w=320, h=240, origin=(0.0, 0.0), layer_size=None, **overrides):
         48.0,                          # 2: distance
         40.0,                          # 3: softness
         65.0,                          # 4: opacity
-        5.0,                           # 5: layers
-        55.0,                          # 6: falloff
-        0.0,                           # 7: spread
-        0.02, 0.03, 0.06, 1.0,         # 8..11: color_near
-        0.08, 0.14, 0.28, 1.0,         # 12..15: color_far
-        origin[0] + lw * 0.5,          # 16: origin_point.x (buffer px)
-        origin[1] + lh * 0.5,          # 17: origin_point.y (buffer px)
+        origin[0] + lw * 0.5,          # 5: origin_point.x (buffer px)
+        origin[1] + lh * 0.5,          # 6: origin_point.y (buffer px)
+        5.0,                           # 7: layers
+        55.0,                          # 8: falloff
+        0.0,                           # 9: spread
+        0.02, 0.03, 0.06, 1.0,         # 10..13: color_near
+        0.08, 0.14, 0.28, 1.0,         # 14..17: color_far
         0.0,                           # 18: shadow_only
         100.0,                         # 19: mix
     ]
